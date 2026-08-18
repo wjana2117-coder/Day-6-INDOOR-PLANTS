@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    text-align: center;
+    background: #f3f7f1;
+}
+.plants-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    @media (max-width: 600px) {
+    .plant-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+}
+.plant-card {
+    width: 240px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.plant-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.plant-card h2 {
+    margin: 15px 0 10px;
+    font-size: 22px;
+}
+.plant-card p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 14px;
+}
+.price {
+    color: #4f7d4f !important;
+    font-size: 22px !important;
+    font-weight: bold;
+    margin: 15px 0;
+}
+.plant-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: #6f966f;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+.plant-card {
+    transition: 0.3s;
+}
+
+.plant-card:hover {
+    transform: translateY(-8px);
+}
+.plant-card button:hover {
+    background: #557a55;
+}
+h1 {
+    color: #355e3b;
+    margin-bottom: 5px;
+}
+
+body > p {
+    color: #777;
+    margin-top: 0;
+}
